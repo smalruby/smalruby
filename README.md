@@ -1,5 +1,16 @@
 # smalruby
 
+> [!NOTE]
+> **Looking for the current Smalruby?** This is the original Smalruby (2013–). The current Smalruby is a block and Ruby editor based on Scratch 3.0. It runs in the browser, so you do not need to install anything.
+>
+> - Use it now: <https://smalruby.app>
+> - Source code: <https://github.com/smalruby/smalruby3-editor>
+> - Project site: <https://smalruby.jp>
+>
+> **いまのスモウルビーはこちら。** このリポジトリは、最初のスモウルビー（2013 年〜）です。いまのスモウルビーは、Scratch 3.0 をもとにした、ブロックと Ruby のエディタです。ブラウザで動くので、インストールは要りません。
+> <https://smalruby.app> ・ ソースは <https://github.com/smalruby/smalruby3-editor> ・ <https://smalruby.jp>
+
+
 [![Gem Version](https://badge.fury.io/rb/smalruby.png)](http://badge.fury.io/rb/smalruby)
 [![Build Status](https://travis-ci.org/smalruby/smalruby.png?branch=master)](https://travis-ci.org/smalruby/smalruby)
 
